@@ -78,7 +78,7 @@
     "protocol-buffers-encodings": "1.1.1",
     "react": "18.2.0",
     "react-i18next": "^14.1.0",
-    "react-native": "0.73.6",
+    "react-native": "0.74.0",
     "react-native-awesome-card-io": "^0.9.1",
     "react-native-background-timer": "^2.4.1",
     "react-native-blocksoft-random": "git+https://git@github.com/trustee-wallet/react-native-blocksoft-random",
@@ -150,7 +150,7 @@
     "thorify": "git+https://git@github.com/trustee-wallet/thorify#dist",
     "tweetnacl": "^1.0.3",
     "url-parse": "^1.5.10",
-    "web3": "1.10.3",
+    "web3": "4.0.1",
     "xrpl": "^3.0.0"
   },
   "devDependencies": {

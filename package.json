@@ -150,7 +150,7 @@
     "thorify": "git+https://git@github.com/trustee-wallet/thorify#dist",
     "tweetnacl": "^1.0.3",
     "url-parse": "^1.5.10",
-    "web3": "1.10.3",
+    "web3": "4.0.1",
     "xrpl": "^3.0.0"
   },
   "devDependencies": {
